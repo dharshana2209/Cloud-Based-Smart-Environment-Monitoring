@@ -90,7 +90,7 @@ flowchart TD
     G --> I["Buzzer Alert"]
 
     E --> J["Cloud Dashboard"]
-```
+``` 
 
 ## Future Enhancements
 
