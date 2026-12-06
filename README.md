@@ -72,3 +72,34 @@ The project demonstrates the integration of embedded systems, sensor interfacing
 
 [▶ Watch the Project Demonstration on YouTube](https://youtu.be/CydrrLtwjy0)
 
+
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A["Sensor Node (ESP32)"] --> B["Temperature Sensor (DHT11)"]
+    A --> C["Presence Detection"]
+    A --> D["Wi-Fi / MQTT"]
+    D --> E["Adafruit IO Cloud"]
+
+    F["Control Node (ESP32)"] <--> E
+    G["Alert Node (ESP32)"] <--> E
+
+    G --> H["LED Indicator"]
+    G --> I["Buzzer Alert"]
+
+    E --> J["Cloud Dashboard"]
+```
+
+## Future Enhancements
+
+- **Mobile Application:** Develop a mobile app to monitor temperature and presence remotely.
+- **Additional Sensors:** Integrate smoke, gas, humidity, and air-quality sensors.
+- **Real-Time Notifications:** Send alerts through mobile notifications or email.
+- **Data Analytics:** Store historical sensor data and analyze environmental changes.
+- **Energy Efficiency:** Optimize the system to reduce power consumption.
+- **Scalability:** Expand the system to monitor multiple rooms or buildings.
+
+
+
