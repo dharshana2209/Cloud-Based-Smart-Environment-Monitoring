@@ -67,7 +67,8 @@ The project demonstrates the integration of embedded systems, sensor interfacing
 ### 3. Final Project Output
 ![Project Result](result_project.jpeg)
 
+
 ### 4. Project Demonstration Video
 
-[Watch Project Demo](output%20video.mp4)
+[▶ Watch the Project Demonstration on YouTube](https://youtu.be/CydrrLtwjy0)
 
