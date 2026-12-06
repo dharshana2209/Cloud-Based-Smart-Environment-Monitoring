@@ -1,12 +1,12 @@
- Cloud-Based Smart Environment Monitoring and Alert System
+ ## Cloud-Based Smart Environment Monitoring and Alert System
 
-Project Overview
+## Project Overview
 
 The Cloud-Based Smart Environment Monitoring and Alert System is an IoT-based project developed using ESP32. It monitors temperature and human presence and provides remote monitoring through the Adafruit IO cloud platform.
 
 The system uses MQTT communication to transfer sensor data and generate audio-visual alerts based on predefined conditions.
 
-Objectives
+## Objectives
 
 - Monitor environmental temperature and human presence.
 - Transfer sensor data to the cloud.
@@ -14,7 +14,7 @@ Objectives
 - Control the alert system using a cloud-based master switch.
 - Generate alerts using an LED and buzzer.
 
- Hardware Requirements
+ ## Hardware Requirements
 
 - ESP32 Development Board
 - DHT11 Temperature Sensor
@@ -24,7 +24,7 @@ Objectives
 - Connecting Wires
 - Breadboard / IoT Trainer Kit
 
- Software and Technologies
+## Software and Technologies
 
 - Arduino IDE
 - Embedded C (Arduino Framework)
@@ -33,7 +33,7 @@ Objectives
 - Wi-Fi
 - Wokwi Simulation
 
- System Architecture
+## System Architecture
 
 The system consists of three functional nodes:
 
@@ -41,7 +41,7 @@ The system consists of three functional nodes:
 2. **Control Node:** Receives the cloud-based master switch command and manages alert system control.
 3. **Alert Node:** Monitors the relevant cloud feed values and activates the LED and buzzer when abnormal conditions are detected.
 
-Working Principle
+## Working Principle
 
 1. ESP32 establishes Wi-Fi connectivity.
 2. The Sensor Node collects temperature and presence information.
@@ -51,6 +51,23 @@ Working Principle
 6. When the system is enabled and abnormal conditions are detected, the LED and buzzer are activated.
 7. The readings and system status can be monitored through the cloud dashboard.
 
- Project Outcome
+## Project Outcome
 
 The project demonstrates the integration of embedded systems, sensor interfacing, wireless communication and cloud-based IoT monitoring for environmental monitoring and alert generation.
+
+
+## Project Demonstration
+
+### 1. Adafruit IO Dashboard
+![Dashboard](dashboard%20view.jpeg)
+
+### 2. ESP32 Trainer Kit
+![ESP32 Board](esp-32board.jpeg)
+
+### 3. Final Project Output
+![Project Result](result_project.jpeg)
+
+### 4. Project Demonstration Video
+
+[Watch Project Demo](output%20video.mp4)
+
